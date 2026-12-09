@@ -2,16 +2,16 @@
 
 Homebrew formulae for Christian De Leon's CLI tools.
 
-## Install `lumn`
+## Install `lumos`
 
 ```bash
-brew install christian-deleon/tap/lumn
+brew install christian-deleon/tap/lumos
 ```
 
 Then add this line to the end of `~/.bashrc`:
 
 ```bash
-[[ -f "$(brew --prefix)/share/lumn/lumn.bash" ]] && source "$(brew --prefix)/share/lumn/lumn.bash"
+[[ -f "$(brew --prefix)/share/lumos/lumos.bash" ]] && source "$(brew --prefix)/share/lumos/lumos.bash"
 ```
 
-See [christian-deleon/lumn](https://github.com/christian-deleon/lumn) for documentation.
+See [christian-deleon/lumos](https://github.com/christian-deleon/lumos) for documentation.
